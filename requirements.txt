@@ -1,0 +1,4 @@
+# Requerimientos para Escáner de Red (Python)
+# Este script base usa la librería estándar, pero se recomienda Scapy para funciones avanzadas.
+
+scapy==2.5.0
